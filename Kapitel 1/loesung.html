@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title> WIR FIXEN DEN CODE </title>
+</head>
+
+<!-- Element head is missing a required instance of child element title.
+ Dieses Felher bedeutet,dass der Element head also das Anfang/Grundgerüst von der Datei
+ kein Title hat,das Problem kann man beheben dadurch,dass man ein <title> <title> Element in den Grundgerüst hinzufügt. -->
+
+<body>
+    <h1>Meine tolle Webseite</h1>
+
+<!--  End tag h2 seen, but there were open elements. 
+  Das Anfang Tag startete mit <h1> endete aber mit <h2> also der start und endtag passen nicht zusammen dieses Fehler 
+    kann man beheben das man den endtag durch <h1> ersetzt-->
+
+    <p>Text</p>
+<ul>
+    <li>Zimmer aufräumen</li>
+    <li>Hausaufgaben machen<br>Mit Bello Gassi gehen</li>
+    <li>Spülmaschine ausräumen</li>
+    </ul>
+
+<!--  Element ul not allowed as child of element ol in this context. (Suppressing further errors from this subtree.)
+  Unclosed element ul. Unclosed element ol.
+  Hier ist das Problem das man zuerstmal ol schreibt also ein ordered List haben will aber man danach mit dem tag ul (unordered list) endet
+  das ist ein Problem da diese nicht zusammen passen und verschiedene Funktionen haben also anders funktionieren -->
+
+</body>
+
+<!-- : End tag for body seen, but there were unclosed elements.
+ In der Datei gabs mehrere ungeschlossene tags wie das <ol> das nicht geschlossen wurde oderwie das <h1> beide wurden nicht geschlossen bzw
+    der end und start tag passten nicht deswegen kommt auch der Fehler raus weil in dem Element <body> ungeschlossene tags/elemente gibts -->
+
+</html>
